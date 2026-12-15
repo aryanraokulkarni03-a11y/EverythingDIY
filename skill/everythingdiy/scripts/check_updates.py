@@ -8,8 +8,8 @@ from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 OWNER = "aryanraokulkarni03-a11y"
-REPOSITORY = "diy-guidebook-skill"
-BUNDLED_VERSION = "0.1.0"
+REPOSITORY = "EverythingDIY"
+BUNDLED_VERSION = "0.2.0"
 LIMIT = 150000
 TIMEOUT = 5
 
@@ -22,7 +22,7 @@ def version(value):
 
 
 def fetch(url):
-    request = Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "diy-guidebook-skill"})
+    request = Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "everythingdiy-skill"})
     with urlopen(request, timeout=TIMEOUT) as response:
         # Refuse redirects to a different host rather than following an arbitrary URL.
         from urllib.parse import urlparse
@@ -46,10 +46,10 @@ def check(fetcher=fetch):
             raise ValueError("release is not stable")
         if version(tag) <= version(BUNDLED_VERSION):
             return {"status": "bundled_current", "bundled_version": BUNDLED_VERSION, "latest_tag": tag}
-        prefix = f"https://raw.githubusercontent.com/{OWNER}/{REPOSITORY}/{quote(tag, safe='')}/skill/diy-guidebook"
+        prefix = f"https://raw.githubusercontent.com/{OWNER}/{REPOSITORY}/{quote(tag, safe='')}/skill/everythingdiy"
         skill = fetcher(prefix + "/SKILL.md")
         reference = fetcher(prefix + "/references/guidebook-quality.md")
-        if not skill.startswith("---\n") or "name: diy-guidebook" not in skill[:1000] or not reference.strip():
+        if not skill.startswith("---\n") or "name: everythingdiy" not in skill[:1000] or not reference.strip():
             raise ValueError("release is missing expected skill content")
         return {"status": "newer_guidance", "bundled_version": BUNDLED_VERSION, "latest_tag": tag,
                 "skill_text": skill, "reference_text": reference,

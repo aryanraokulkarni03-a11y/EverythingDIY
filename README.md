@@ -1,11 +1,11 @@
-# DIY Guidebook skill
+# EverythingDIY skill
 
 A Claude-first skill for turning a DIY idea, image or link into a detailed, picture-first build booklet. It includes a visual-quality reference and an optional check for the latest stable release in the official GitHub repository.
 
 ## Install
 
-- **Claude.ai:** Download the release ZIP and upload it using the skill/plugin upload flow available on your account. The ZIP contains the `diy-guidebook/` folder.
-- **Claude Code:** Put `skill/diy-guidebook/` in `.claude/skills/diy-guidebook/` for a project or `~/.claude/skills/diy-guidebook/` for personal use.
+- **Claude.ai:** Download the release ZIP and upload it using the skill/plugin upload flow available on your account. The ZIP contains the `everythingdiy/` folder.
+- **Claude Code:** Put `skill/everythingdiy/` in `.claude/skills/everythingdiy/` for a project or `~/.claude/skills/everythingdiy/` for personal use.
 
 ## Updates
 

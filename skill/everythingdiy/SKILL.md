@@ -1,9 +1,9 @@
 ---
-name: diy-guidebook
+name: everythingdiy
 description: Create detailed, illustrated DIY build guidebooks from project ideas, product images, or links. Use when someone asks how to build, make, recreate, or assemble room decor, furniture, crafts, or another physical object, especially when they want step-by-step visual instructions.
 ---
 
-# DIY Guidebook
+# EverythingDIY
 
 Turn the user's idea, photo, or product link into a complete, practical guidebook for making the object. The result should have the visual clarity of a flat-pack assembly booklet and the teaching depth of a patient expert: show **how** to do each action, including the small transitions that a beginner would not know. Adapt to the actual project and materials; this skill is not limited to paper craft.
 
