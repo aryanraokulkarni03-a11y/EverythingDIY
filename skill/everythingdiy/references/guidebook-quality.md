@@ -19,5 +19,5 @@ Use this when planning and reviewing a DIY booklet. Adapt it to the user's objec
 5. Demonstrate every distinct operation and its difficult transitions: for example, how a zigzag is made, a reverse fold changes direction, a hole is placed, a thread passes and is tied, or a frame is assembled. Only include operations relevant to the project.
 6. Check physical fit and sequence, including clearances, stock layouts, component insertion, fasteners and allowances. Drawing from a single model helps consistency but is not proof of a real-world fit.
 7. Inspect every rendered page for clipped or overlapping content, misleading illustrations and unreadable labels. Do not substitute a generic shape for an unsupported action.
-8. Keep local costs dated and sourced when available. Identify unknown prices and assumptions rather than presenting guesses as facts.
+8. Keep available local costs dated and sourced; mark unknown prices and estimates clearly. Do not delay the booklet to fill price gaps.
 9. Be candid about what has not been physically checked or independently reviewed when it affects a decision. Do not treat a warning, model calculation or user acceptance as proof of safety.
