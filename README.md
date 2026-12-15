@@ -6,7 +6,7 @@ Turn a DIY idea, product photo, or link into a detailed, picture-first build gui
 
 1. On the [EverythingDIY repository](https://github.com/aryanraokulkarni03-a11y/EverythingDIY), open the latest release. You can also [go directly to the latest release](https://github.com/aryanraokulkarni03-a11y/EverythingDIY/releases/latest).
 
-   ![The latest release link on GitHub](assets/install/01-latest-release.png)
+   <img src="assets/install/01-latest-release.png" alt="The latest release link on GitHub" width="380">
 
 2. Under **Assets**, download **EverythingDIY.zip**. Choose this file, not the source-code ZIP.
 
@@ -26,7 +26,7 @@ Turn a DIY idea, product photo, or link into a detailed, picture-first build gui
 
 6. Close Settings, then select **Plugins** in the Claude sidebar.
 
-   ![Plugins in the Claude sidebar](assets/install/06-open-plugins.png)
+   <img src="assets/install/06-open-plugins.png" alt="Plugins in the Claude sidebar" width="350">
 
 7. Click **Add**.
 
@@ -34,7 +34,7 @@ Turn a DIY idea, product photo, or link into a detailed, picture-first build gui
 
 8. Choose **Upload plugin**.
 
-   ![Upload plugin in the Add menu](assets/install/08-upload-plugin.png)
+   <img src="assets/install/08-upload-plugin.png" alt="Upload plugin in the Add menu" width="400">
 
 9. Click the upload area or drag in the **EverythingDIY.zip** file you downloaded. Select it, then click **Upload** once the button becomes available.
 
