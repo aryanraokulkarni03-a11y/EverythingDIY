@@ -1,6 +1,14 @@
+![A warm sketchbook illustration of DIY décor and drawing tools](assets/branding/guidebook-illustration.png)
+
 # EverythingDIY
 
+*From an idea to something you can make.*
+
 Turn a DIY idea, product photo, or link into a detailed, picture-first build guide with Claude.
+
+**Share your idea** · **Plan the build** · **Make it your own**
+
+---
 
 ## Install on Claude.ai
 
