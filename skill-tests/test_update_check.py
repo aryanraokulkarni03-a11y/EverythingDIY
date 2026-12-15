@@ -10,12 +10,12 @@ spec.loader.exec_module(updates)
 
 class UpdateCheckTests(unittest.TestCase):
     def test_current_version(self):
-        result = updates.check(lambda url: json.dumps({'tag_name': 'v0.2.0', 'draft': False, 'prerelease': False}))
+        result = updates.check(lambda url: json.dumps({'tag_name': 'v0.3.0', 'draft': False, 'prerelease': False}))
         self.assertEqual(result['status'], 'bundled_current')
 
     def test_newer_returns_both_documents(self):
         def fetch(url):
-            if url.endswith('/releases/latest'): return json.dumps({'tag_name': 'v0.3.0', 'draft': False, 'prerelease': False})
+            if url.endswith('/releases/latest'): return json.dumps({'tag_name': 'v0.4.0', 'draft': False, 'prerelease': False})
             if url.endswith('/SKILL.md'): return '---\nname: everythingdiy\n---\nUpdated'
             return '# Quality reference'
         result = updates.check(fetch)
@@ -29,7 +29,7 @@ class UpdateCheckTests(unittest.TestCase):
 
     def test_incomplete_release_fallback(self):
         def fetch(url):
-            if url.endswith('/releases/latest'): return json.dumps({'tag_name': 'v0.3.0'})
+            if url.endswith('/releases/latest'): return json.dumps({'tag_name': 'v0.4.0'})
             return ''
         self.assertEqual(updates.check(fetch)['status'], 'bundled_fallback')
 
@@ -38,7 +38,7 @@ class UpdateCheckTests(unittest.TestCase):
         self.assertEqual(result['status'], 'bundled_fallback')
 
     def test_prerelease_not_used(self):
-        result = updates.check(lambda url: json.dumps({'tag_name': 'v0.2.0', 'prerelease': True}))
+        result = updates.check(lambda url: json.dumps({'tag_name': 'v0.4.0', 'prerelease': True}))
         self.assertEqual(result['status'], 'bundled_fallback')
 
 if __name__ == '__main__': unittest.main()
