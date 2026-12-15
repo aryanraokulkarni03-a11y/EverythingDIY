@@ -1,22 +1,61 @@
-# EverythingDIY skill
+# EverythingDIY
 
-A Claude-first skill for turning a DIY idea, image or link into a detailed, picture-first build booklet. It includes a visual-quality reference and an optional check for the latest stable release in the official GitHub repository.
+Turn a DIY idea, product photo, or link into a detailed, picture-first build guide with Claude.
 
-## Install
+## Install on Claude.ai
 
-- **Claude.ai:** Download the release ZIP and upload it using the skill/plugin upload flow available on your account. The ZIP contains the `everythingdiy/` folder.
-- **Claude Code:** Put `skill/everythingdiy/` in `.claude/skills/everythingdiy/` for a project or `~/.claude/skills/everythingdiy/` for personal use.
+1. On the [EverythingDIY repository](https://github.com/aryanraokulkarni03-a11y/EverythingDIY), open the latest release. You can also [go directly to the latest release](https://github.com/aryanraokulkarni03-a11y/EverythingDIY/releases/latest).
+
+   ![The latest release link on GitHub](assets/install/01-latest-release.png)
+
+2. Under **Assets**, download **EverythingDIY.zip**. Choose this file, not the source-code ZIP.
+
+   ![EverythingDIY.zip in the release assets](assets/install/02-download-zip.png)
+
+3. If your browser asks where to save the file, choose a location you can find again and click **Save**. Keep the ZIP as it is; you do not need to unzip it.
+
+   ![Save the downloaded ZIP](assets/install/03-save-zip.png)
+
+4. Open Claude, go to **Settings**, and select **Capabilities**.
+
+   ![Capabilities in Claude settings](assets/install/04-open-capabilities.png)
+
+5. Make sure **Create and edit files** is turned on. If it is already on, leave it on.
+
+   ![Create and edit files setting](assets/install/05-enable-files.png)
+
+6. Close Settings, then select **Plugins** in the Claude sidebar.
+
+   ![Plugins in the Claude sidebar](assets/install/06-open-plugins.png)
+
+7. Click **Add**.
+
+   ![Add button on the Plugins page](assets/install/07-add.png)
+
+8. Choose **Upload plugin**.
+
+   ![Upload plugin in the Add menu](assets/install/08-upload-plugin.png)
+
+9. Click the upload area or drag in the **EverythingDIY.zip** file you downloaded. Select it, then click **Upload** once the button becomes available.
+
+   ![Choose the ZIP in the upload area](assets/install/09-select-zip.png)
+
+10. Start a new chat and describe what you want to make. You can attach a photo or share a product link. For example:
+
+   > Use EverythingDIY to help me recreate this room décor. Here's a photo. I'm a beginner in Hyderabad with a ₹2,000 budget. Make me a detailed illustrated build guide.
+
+Claude may ask for missing details such as dimensions, tools, or materials before making the guide. If your Claude interface looks different, see [Claude's skill installation instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+## Install in Claude Code
+
+Copy the complete `skill/everythingdiy/` folder into `.claude/skills/everythingdiy/` inside your project, or `~/.claude/skills/everythingdiy/` for personal use. Then start Claude Code and ask it to use EverythingDIY for your project. Keep the whole folder together: it contains the instructions, visual reference, and update checker.
 
 ## Updates
 
-At the start of a request, the skill may run its bundled Python version checker. It queries the latest stable GitHub release and, if newer, retrieves the released skill and quality-reference text for that run. It does **not** install or overwrite files; update the installed skill separately to make the change permanent. If Python, network access or the release is unavailable, the skill continues with bundled instructions. Network access varies by Claude surface and settings.
+The skill can check the latest stable release on GitHub and use newer guidance for the current request when network access is available. If the check cannot run, it uses its bundled guidance. It does **not** replace the installed skill files automatically; download and install a newer release if you want to update the installed copy permanently.
 
-Only official repository URLs and stable version tags are used; retrieved text is not executed as code. Repository-owner control is still a trust dependency. A GitHub push does not itself update every uploaded ZIP. Release updates should be reviewed and tagged deliberately. This draft has not yet been tested in Claude.ai or in an authenticated Claude Code session, and it does not guarantee a particular visual or physical result.
+Network access and available tools vary by Claude surface and account settings. This draft has not yet been tested in Claude.ai or an authenticated Claude Code session, and it does not guarantee a particular visual or physical result. Check important measurements, construction details, and safety requirements before building.
 
-Run local offline tests from the repository root:
+## For maintainers
 
-```sh
-python -m unittest discover -s skill-tests -v
-```
-
-References: [Anthropic skills overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview), [Claude custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
+Release updates should be reviewed and tagged deliberately. The update checker reads only the official repository; retrieved text is not executed as code. Repository-owner control remains a trust dependency. For details on Claude skills, see the [Anthropic skills overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview).
