@@ -1,4 +1,4 @@
-# EverythingDIY
+# EverythingDIY ⋆｡°✩
 
 Turn a DIY idea, product photo, or link into a detailed, picture-first build guide with Claude.
 
