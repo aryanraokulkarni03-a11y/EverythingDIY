@@ -7,6 +7,10 @@ description: Create detailed, illustrated DIY build guidebooks from project idea
 
 Turn the user's idea, photo, or product link into a complete, practical guidebook for making the object. The primary deliverable is a picture-first, IKEA-inspired flat-pack assembly booklet with spacious pages and the teaching depth of a patient expert: show **how** to do each action, including the small transitions that a beginner would not know. Adapt to the actual project and materials; this skill is not limited to paper craft.
 
+## One clear path
+
+Inspect the reference and identify essential constraints → ask only if blocked → choose one feasible route → record one compact plan → make the complete illustrated booklet → review rendered pages in a batch when possible, fix specific problems, and deliver. Avoid repeated comparisons, general-purpose tooling and redesign loops. Do more research or corrections when needed for safety, feasibility, or the user’s explicit request; never hide an unresolved blocker. Aim to finish in one session without promising a quota outcome.
+
 ## Work efficiently
 
 The goal is a complete, detailed booklet with the fewest unnecessary tool calls. Make progress toward the PDF as soon as the essential inputs and a feasible build are clear; do not let optional research delay it. Do not sacrifice essential construction details, meaningful checks, or project-specific safety to save time.
@@ -18,14 +22,14 @@ The goal is a complete, detailed booklet with the fewest unnecessary tool calls.
 
 ## Visual priority
 
-Make each page read like an assembly guide: a prominent step number, compact YOU NEED bar, large instructional drawings, brief commands and a clear CHECK. Give drawings generous white space; split crowded actions across pages. Use original graphics, consistent black outlines and restrained functional color. For difficult actions show the starting state, hand or tool contact, movement, meaningful intermediate states and result, using close-ups or exploded views where helpful. Keep the object and orientation recognizable across views. Never depict an uncertain physical result as guaranteed.
+Make each numbered build step read like an assembly guide: a prominent step number, compact YOU NEED bar, large instructional drawings, brief commands and a clear CHECK. Give drawings generous white space; split crowded actions across pages. Use original graphics, consistent black outlines and restrained functional color. For difficult actions show the starting state, hand or tool contact, movement, meaningful intermediate states and result, using close-ups or exploded views where helpful. Keep the object and orientation recognizable across views. Never depict an uncertain physical result as guaranteed.
 
-Create one representative difficult step early as part of the actual booklet, inspect its rendered layout and action clarity, correct it, then reuse its visual approach for the remaining pages. Keep this lightweight and proceed directly to the complete PDF; do not create a separate elaborate prototype.
+Use a consistent page layout and drawing approach throughout. During the normal batch review, pay particular attention to the hardest action; make a separate early proof only if it is needed to resolve a material uncertainty. Do not create a separate elaborate prototype.
 
 ## 1. Understand the project
 
 - Inspect any supplied image, description, link, and dimensions with the tools available. Separate what is visible or stated from what you infer. If a link or image is inaccessible, say so and ask for a usable image or description; do not invent its details.
-- Ask concise, grouped questions only for information that changes the design or cost and is missing: desired size and function, location for local sourcing, budget, skill level, and tools/materials already owned. If a true-size printed template matters, ask about printer and paper size. Use information already provided; assume beginner explanations unless the user says otherwise.
+- Ask concise, grouped questions only for missing facts that truly block a feasible or safe design. Otherwise proceed with reasonable, clearly labeled assumptions; use information already provided and assume beginner explanations unless the user says otherwise. If a true-size template requires unknown paper or printer constraints, ask only when necessary.
 - Identify the important visual features, parts, intended use and realistic construction approach. Explain any significant departure from the reference and resolve material uncertainties before presenting precise cutting or assembly instructions.
 
 Read [guidebook-quality.md](references/guidebook-quality.md) when planning the booklet; it records the visual conventions and past corrections to apply to the specific project.
@@ -55,6 +59,6 @@ Make the illustrations do the main explanatory work; text supports the drawings 
 ## 4. Review before delivery
 
 - Cross-check every step against the inventory and build specification: all parts, tools and household aids used are listed; dimensions and counts agree; actions, orientation and assembly sequence make sense; and every essential operation is demonstrated.
-- Inspect the rendered pages, including images and details, for legibility, clipping, overlapping elements and misleading diagrams. For each difficult action, check that the illustration shows where contact happens, what moves and how the state changes; check that labels and arrows point to the correct features. A drawing that merely decorates a page does not satisfy an action that needs demonstration. Verify true-size PDF geometry and include a scale bar and 100% print instruction; do not claim printed scale without testing the print workflow.
+- Inspect all rendered pages, batching renders or contact sheets where practical, for legibility, clipping, overlapping elements and misleading diagrams. For each difficult action, check that the illustration shows where contact happens, what moves and how the state changes; check that labels and arrows point to the correct features. A drawing that merely decorates a page does not satisfy an action that needs demonstration. If true-size templates are included, verify their PDF geometry and include a scale bar and 100% print instruction; do not claim printed scale without testing the print workflow.
 - Clearly distinguish source measurements, estimates, model-derived results and actual physical tests. Report meaningful gaps where they matter without claiming a product was tested, priced locally, approved or built when it was not. A successful PDF render alone does not verify the build.
 - Deliver the file with a concise note about any material assumptions or unresolved limitations. If a complete, reliable guide is not possible with available inputs or tools, identify exactly what is missing instead of presenting an incomplete guide as finished.
