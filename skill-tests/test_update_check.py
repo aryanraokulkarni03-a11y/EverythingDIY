@@ -10,7 +10,7 @@ spec.loader.exec_module(updates)
 
 class UpdateCheckTests(unittest.TestCase):
     def test_current_version(self):
-        result = updates.check(lambda url: json.dumps({'tag_name': 'v0.3.1', 'draft': False, 'prerelease': False}))
+        result = updates.check(lambda url: json.dumps({'tag_name': 'v0.3.2', 'draft': False, 'prerelease': False}))
         self.assertEqual(result['status'], 'bundled_current')
 
     def test_newer_returns_both_documents(self):

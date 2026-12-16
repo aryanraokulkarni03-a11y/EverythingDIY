@@ -6,7 +6,8 @@ Use this when planning and reviewing a DIY booklet. Adapt it to the user's objec
 
 - Show the intended finished object, then give a visual inventory of materials, tools and named parts. Explain physical piece counts before using labels.
 - Use large, consistent black-line drawings with a stable orientation. Add arrows to show motion, exploded views to show assembly order, and close-ups where a joint, tool contact or fold is difficult to see.
-- Show intermediate actions, hand or tool positions, and before/after states where needed. A single decorative image is not a construction diagram.
+- Show the starting state, hand or tool contact, movement, meaningful intermediate states and result where needed. Use close-ups for difficult interactions; keep geometry and orientation consistent. Do not portray an untested outcome as certain.
+- Give the main drawing ample white space, with a prominent step number, compact YOU NEED bar, short instructions and a CHECK. Split crowded actions across pages. Inspect one representative difficult step early, then reuse its visual approach.
 - Make quantities, measurements, orientation, repetitions, and correct/incorrect choices visible beside the relevant action. Add a short instruction, a list of needed items and an observable check.
 - Use enough pages for legible illustrations; include relevant safety information, finish checks and troubleshooting. True-size templates need a scale bar, verified PDF geometry, and a 100% print instruction.
 
