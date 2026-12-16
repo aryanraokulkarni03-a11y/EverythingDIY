@@ -9,7 +9,7 @@ from urllib.request import Request, urlopen
 
 OWNER = "aryanraokulkarni03-a11y"
 REPOSITORY = "EverythingDIY"
-BUNDLED_VERSION = "0.3.3"
+BUNDLED_VERSION = "0.3.4"
 LIMIT = 150000
 TIMEOUT = 5
 
