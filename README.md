@@ -2,6 +2,15 @@
 
 Turn a DIY idea, product photo, or link into a detailed, picture-first build guide with Claude.
 
+## See a finished guide
+
+> I have an A5 card and a marker. Make a reversible FOCUS / FREE desk sign without scissors or glue.
+
+[<img src="examples/desk-sign/preview.png" alt="One-fold desk sign showing the front face, crease and rear support" width="320">](examples/desk-sign/desk-sign.pdf)
+
+[Read the four-page illustrated guide](examples/desk-sign/desk-sign.pdf). Follow the short edges through the fold, check lettering orientation and set the stance. This worked example was drawn from the bundled guidebook instructions. It is not an authenticated Claude transcript or a physically tested build.
+
+
 ## Install on Claude.ai
 
 1. On the [EverythingDIY repository](https://github.com/aryanraokulkarni03-a11y/EverythingDIY), open the latest release. You can also [go directly to the latest release](https://github.com/aryanraokulkarni03-a11y/EverythingDIY/releases/latest).
@@ -54,8 +63,14 @@ Copy the complete `skill/everythingdiy/` folder into `.claude/skills/everythingd
 
 The skill can check the latest stable release on GitHub and use newer guidance for the current request when network access is available. If the check cannot run, it uses its bundled guidance. It does **not** replace the installed skill files automatically; download and install a newer release if you want to update the installed copy permanently.
 
-Network access and available tools vary by Claude surface and account settings. This draft has not yet been tested in Claude.ai or an authenticated Claude Code session, and it does not guarantee a particular visual or physical result. Check important measurements, construction details, and safety requirements before building.
+Network access and available tools vary by Claude surface and account settings. End-to-end use in Claude.ai and signed-in Claude Code remains unverified. Generated illustrations and measurements may need correction. Check important measurements, construction details, and safety requirements before building.
 
 ## For maintainers
 
 Release updates should be reviewed and tagged deliberately. The update checker reads only the official repository; retrieved text is not executed as code. Repository-owner control remains a trust dependency. For details on Claude skills, see the [Anthropic skills overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview).
+
+### What has been checked
+
+The published v0.3.5 ZIP was unpacked into an isolated project under `.claude/skills/`. The three files matched the source after line-ending normalization. The checker used its bundled fallback when GitHub rate-limited the live release lookup. This verifies the archive layout and offline path, not an authenticated Claude run.
+
+Run `python -B -m unittest discover -s skill-tests -v` from the repository root. The suite exercises release selection, fallback behavior and the expected installation layout. The [skill](skill/everythingdiy/SKILL.md) describes the build process, the [illustration checklist](skill/everythingdiy/references/guidebook-quality.md) explains visual checks and the [updater](skill/everythingdiy/scripts/check_updates.py) handles version checks. The tests cannot judge diagram quality or physical fit.
