@@ -2,6 +2,8 @@
 
 Turn a DIY idea, product photo, or link into a detailed, picture-first build guide with Claude.
 
+I designed the illustrated steps and packaged the skill for Claude. Each step pairs a drawing with a quick check so you can spot a mistake before the next fold or cut.
+
 ## See a finished guide
 
 > I have an A5 card and a marker. Make a reversible FOCUS / FREE desk sign without scissors or glue.
@@ -71,6 +73,6 @@ Release updates should be reviewed and tagged deliberately. The update checker r
 
 ### What has been checked
 
-The published v0.3.5 ZIP was unpacked into an isolated project under `.claude/skills/`. The three files matched the source after line-ending normalization. The checker used its bundled fallback when GitHub rate-limited the live release lookup. This verifies the archive layout and offline path, not an authenticated Claude run.
+I checked the three files in the v0.3.5 ZIP against the source and unpacked them under `.claude/skills/`. The updater fell back to the bundled files when the public API was rate-limited. With the release metadata fetched through GitHub CLI, it correctly reported `bundled_current`.
 
-Run `python -B -m unittest discover -s skill-tests -v` from the repository root. The suite exercises release selection, fallback behavior and the expected installation layout. The [skill](skill/everythingdiy/SKILL.md) describes the build process, the [illustration checklist](skill/everythingdiy/references/guidebook-quality.md) explains visual checks and the [updater](skill/everythingdiy/scripts/check_updates.py) handles version checks. The tests cannot judge diagram quality or physical fit.
+Run `python -B -m unittest discover -s skill-tests -v` to check the installation layout, example files and [updater](skill/everythingdiy/scripts/check_updates.py). To review a guide, use the [skill instructions](skill/everythingdiy/SKILL.md) and [illustration checklist](skill/everythingdiy/references/guidebook-quality.md).
