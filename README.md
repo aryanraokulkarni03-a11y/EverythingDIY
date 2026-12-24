@@ -1,4 +1,4 @@
-# EverythingDIY ⋆｡°✩
+# EverythingDIY
 
 Turn a DIY idea, product photo, or link into a detailed, picture-first build guide with Claude.
 
@@ -6,7 +6,7 @@ I designed the illustrated steps and packaged the skill for Claude. Each step pa
 
 ## Install on Claude.ai
 
-1. On the [EverythingDIY repository](https://github.com/aryanraokulkarni03-a11y/everythingdiy), open the latest release. You can also [go directly to the latest release](https://github.com/aryanraokulkarni03-a11y/everythingdiy/releases/latest).
+1. On the [EverythingDIY repository](https://github.com/aryanraokulkarni03-a11y/EverythingDIY), open the latest release. You can also [go directly to the latest release](https://github.com/aryanraokulkarni03-a11y/EverythingDIY/releases/latest).
 
    <img src="assets/install/01-latest-release.png" alt="The latest release link on GitHub" width="380">
 
