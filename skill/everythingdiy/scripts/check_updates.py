@@ -8,7 +8,7 @@ from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 OWNER = "aryanraokulkarni03-a11y"
-REPOSITORY = "everything-diy"
+REPOSITORY = "everythingdiy"
 BUNDLED_VERSION = "0.3.5"
 LIMIT = 150000
 TIMEOUT = 5
