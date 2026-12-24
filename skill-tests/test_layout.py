@@ -17,9 +17,7 @@ class LayoutTest(unittest.TestCase):
                 self.assertIn(rel, instructions)
                 self.assertTrue((path / rel).is_file())
 
-    def test_example_links(self):
-        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    def test_example_files(self):
         for name, magic in (("desk-sign.pdf", b"%PDF-"), ("preview.png", b"\x89PNG")):
             rel = "examples/desk-sign/" + name
-            self.assertIn(rel, readme)
             self.assertTrue((ROOT / rel).read_bytes().startswith(magic))

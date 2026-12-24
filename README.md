@@ -4,15 +4,6 @@ Turn a DIY idea, product photo, or link into a detailed, picture-first build gui
 
 I designed the illustrated steps and packaged the skill for Claude. Each step pairs a drawing with a quick check so you can spot a mistake before the next fold or cut.
 
-## See a finished guide
-
-> I have an A5 card and a marker. Make a reversible FOCUS / FREE desk sign without scissors or glue.
-
-[<img src="examples/desk-sign/preview.png" alt="One-fold desk sign showing the front face, crease and rear support" width="320">](examples/desk-sign/desk-sign.pdf)
-
-[Read the four-page illustrated guide](examples/desk-sign/desk-sign.pdf). Follow the short edges through the fold, check lettering orientation and set the stance. This worked example was drawn from the bundled guidebook instructions. It is not an authenticated Claude transcript or a physically tested build.
-
-
 ## Install on Claude.ai
 
 1. On the [EverythingDIY repository](https://github.com/aryanraokulkarni03-a11y/EverythingDIY), open the latest release. You can also [go directly to the latest release](https://github.com/aryanraokulkarni03-a11y/EverythingDIY/releases/latest).
